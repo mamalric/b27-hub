@@ -146,6 +146,22 @@ const PORTES = [
     maj: "2026-11-17"
   },
 
+  // Le pendant VRD de la carte plomberie "dimensionnement-eau-froide-sanitaire" :
+  // il reçoit le débit de pointe calculé côté bâtiment.
+  {
+    id: "reseau-eau-potable-surpresseur",
+    nom: "Réseau d'eau potable et surpresseur",
+    pitch: "Diamètres et pertes de charge du réseau enterré selon la NF EN 805, surpresseur selon la NF EN 806-2, avec note de calcul.",
+    en: { nom: "Water Mains and Booster", pitch: "Buried water main sizing and pressure drops to EN 805, booster set to EN 806-2, with a calculation note." },
+    url: "https://mamalric.github.io/calculette-eau-froide/vrd.html",
+    categorie: "vrd",
+    statut: "beta",
+    type: "outil",
+    icone: "reseau",
+    tags: ["eau potable", "AEP", "surpresseur", "EN 805", "pertes de charge"],
+    maj: "2026-11-28"
+  },
+
   // La Bible technique est faite par la maison, comme les outils, mais elle
   // couvre tous les métiers : elle se range donc dans les ressources, en
   // carte d'outil plutôt qu'en lien extérieur. Bêta tant que ses fiches
@@ -182,15 +198,15 @@ const PORTES = [
   {
     id: "dimensionnement-eau-froide-sanitaire",
     nom: "Dimensionnement Eau froide sanitaire",
-    pitch: "Diamètres et pertes de charge du réseau d'eau froide, à partir des appareils desservis.",
-    en: { nom: "Cold Water Sizing", pitch: "Diameters and pressure drops of the cold water network, from the fixtures served." },
-    url: "",
+    pitch: "Débits, diamètres et pressions de l'eau froide selon le NF DTU 60.11, saisis sur un synoptique, avec note de calcul.",
+    en: { nom: "Cold Water Sizing", pitch: "Cold water flows, pipe sizes and pressures to NF DTU 60.11, drawn on a schematic, with a calculation note." },
+    url: "https://mamalric.github.io/calculette-eau-froide/cvc.html",
     categorie: "plomberie",
-    statut: "a-venir",
+    statut: "beta",
     type: "outil",
     icone: "gouttes",
-    tags: ["EFS", "diamètres", "DTU 60.11"],
-    maj: "2026-08-29"
+    tags: ["EFS", "eau froide", "diamètres", "DTU 60.11", "débit de pointe"],
+    maj: "2026-11-28"
   },
 
   {
