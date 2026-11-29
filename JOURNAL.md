@@ -8,7 +8,7 @@
 
 Deux tracés ont été proposés côte à côte, à la taille de la carte et en grand, en clair et en sombre : nuage, pluie et bassin, retenu, et goutte et bassin. Une cuve enterrée et une maison avec gouttière et descente ont été essayées puis écartées : illisibles à 21 px, et la maison évoquait le bâtiment plutôt que la parcelle.
 
-Contrôlé dans le portail servi en local : la carte et la ligne des nouveautés portent le nouveau tracé, en thème clair comme en sombre, console vide. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec deux avertissements qui précèdent cette séance (cinq mots-clés sur les deux cartes Eau froide, la carte n'en affiche que quatre). À la demande de l'utilisateur, l'outil reprend le même tracé dans sa page, son favicon et son image d'aperçu (son ancien nuage était coupé en haut), dans son propre dépôt. Non publié : part sur `main` quand l'utilisateur le demandera.
+Contrôlé dans le portail servi en local : la carte et la ligne des nouveautés portent le nouveau tracé, en thème clair comme en sombre, console vide. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec deux avertissements qui précèdent cette séance (cinq mots-clés sur les deux cartes Eau froide, la carte n'en affiche que quatre). À la demande de l'utilisateur, l'outil reprend le même tracé dans sa page, son favicon et son image d'aperçu (son ancien nuage était coupé en haut), dans son propre dépôt. Publié le même jour sur accord de l'utilisateur (`main` sur 7300441, l'outil sur 089a1e7), déploiements GitHub Pages réussis du premier coup ; contrôlé en ligne : nouveau tracé sur la carte et dans la ligne des nouveautés, console vide. Cette note part avec la prochaine publication.
 
 ## 2026-11-19, toutes les icônes viennent de Lucide
 
