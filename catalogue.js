@@ -223,16 +223,14 @@ const PORTES = [
     maj: "2026-11-29"
   },
 
-  // Calculette prête le 29/11/2026, pas encore en ligne : à la publication,
-  // url "https://mamalric.github.io/calculette-bac-a-graisse/" et statut "beta".
   {
     id: "dimensionnement-bac-a-graisse",
     nom: "Dimensionnement Bac à graisse",
     pitch: "Taille nominale du séparateur à graisses selon la NF EN 1825-2, débourbeur et raccordements, avec note de calcul.",
     en: { nom: "Grease Separator Sizing", pitch: "Grease separator nominal size to EN 1825-2, sludge trap and connections, with a calculation note." },
-    url: "",
+    url: "https://mamalric.github.io/calculette-bac-a-graisse/",
     categorie: "plomberie",
-    statut: "a-venir",
+    statut: "beta",
     type: "outil",
     icone: "marmite",
     tags: ["séparateur à graisses", "BAG", "EN 1825", "restauration"],

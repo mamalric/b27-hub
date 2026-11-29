@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, calculette Bac à graisse en bêta
+
+La Calculette Bac à graisse est en ligne depuis le 2026-11-29 : https://mamalric.github.io/calculette-bac-a-graisse/ (dépôt `mamalric/calculette-bac-a-graisse`, GitHub Pages depuis `main`, vérifiée en ligne). La carte plomberie "Dimensionnement Bac à graisse", posée le même jour en "à venir", passe en bêta et ouvre ce site ; le commentaire qui annonçait l'adresse est retiré.
+
 ## 2026-11-29, carte du bac à graisse posée en attendant sa publication
 
 À la demande de l'utilisateur, qui prépare la publication de la Calculette Bac à graisse (taille nominale d'un séparateur à graisses selon la NF EN 1825-2), la plomberie reçoit une carte "Dimensionnement Bac à graisse", en statut "à venir" et sans adresse tant que la calculette n'est pas en ligne. Un commentaire au-dessus de la carte donne l'adresse prévue, https://mamalric.github.io/calculette-bac-a-graisse/, et le statut bêta à lui donner le jour de la publication.
