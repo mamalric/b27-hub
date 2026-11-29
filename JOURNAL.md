@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, calculette Gaines de ventilation en bêta
+
+À la demande de l'utilisateur, la carte ventilation "Dimensionnement Gaine de ventilation", posée le 29 août en "à venir", passe en bêta et ouvre https://mamalric.github.io/calculette-gaines-ventilation/ (dépôt `mamalric/calculette-gaines-ventilation`, GitHub Pages depuis `main`, vérifiée en ligne le même jour) : sections, vitesses et pertes de charge des réseaux d'air des CTA et caissons (soufflage, reprise, extraction, air neuf, rejet) saisis sur un synoptique, pertes singulières de l'annexe A du NF DTU 68.3 P1-1-1, pression et puissance spécifique du ventilateur, note de calcul. Accroche et traduction anglaise réécrites d'après l'outil livré, sous 140 caractères ; mots-clés "DTU 68.3" et "CTA" ajoutés, icône vent inchangée. La VMC collective viendra en version 2. Bêta tant qu'elle n'a pas été confrontée à une affaire déjà calculée.
+
 ## 2026-11-29, calculette Eaux pluviales en bêta
 
 À la demande de l'utilisateur, la carte plomberie "Dimensionnement Eaux pluviales", posée le 29 août en "à venir", passe en bêta et ouvre https://mamalric.github.io/calculette-eaux-pluviales/ (dépôt `mamalric/calculette-eaux-pluviales`, GitHub Pages depuis `main`, vérifiée en ligne le même jour) : évacuation des eaux pluviales du bâtiment selon le NF DTU 60.11 P3, gouttières, chéneaux, entrées d'eau, descentes et collecteurs, des toitures jusqu'aux sorties vers le lot VRD. Accroche et traduction anglaise réécrites d'après l'outil livré, icône pluie et mots-clés inchangés. La Gestion des eaux pluviales reste l'outil du VRD. Bêta tant qu'elle n'a pas été confrontée à une affaire déjà calculée.

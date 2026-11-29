@@ -181,18 +181,21 @@ const PORTES = [
     maj: "2026-10-27"
   },
 
+  // Réseaux d'air des CTA et caissons (soufflage, reprise, extraction, air neuf, rejet), pertes
+  // singulières de l'annexe A du NF DTU 68.3 P1-1-1 ; la VMC collective viendra en version 2.
+  // Bêta tant qu'elle n'a pas été confrontée à une affaire déjà calculée.
   {
     id: "dimensionnement-gaine-ventilation",
     nom: "Dimensionnement Gaine de ventilation",
-    pitch: "Sections, vitesses et pertes de charge des réseaux aérauliques, tronçon par tronçon.",
-    en: { nom: "Ventilation Duct Sizing", pitch: "Sections, velocities and pressure drops of air networks, run by run." },
-    url: "",
+    pitch: "Sections, vitesses et pertes de charge des réseaux d'air selon le NF DTU 68.3, saisis sur un synoptique, avec note de calcul.",
+    en: { nom: "Ventilation Duct Sizing", pitch: "Air duct sizes, velocities and pressure drops to NF DTU 68.3, drawn on a schematic, with a calculation note." },
+    url: "https://mamalric.github.io/calculette-gaines-ventilation/",
     categorie: "ventilation",
-    statut: "a-venir",
+    statut: "beta",
     type: "outil",
     icone: "vent",
-    tags: ["aéraulique", "gaines", "pertes de charge"],
-    maj: "2026-08-29"
+    tags: ["aéraulique", "gaines", "pertes de charge", "DTU 68.3", "CTA"],
+    maj: "2026-11-29"
   },
 
   {
