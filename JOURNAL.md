@@ -2,6 +2,14 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, une icône dessinée pour la gestion des eaux pluviales
+
+À la demande de l'utilisateur, la carte VRD "Gestion des eaux pluviales" quitte le barrage Lucide (dam), qu'il trouvait pas du tout parlant pour des eaux pluviales. Lucide n'ayant rien qui dise la gestion des eaux pluviales, l'utilisateur autorise exceptionnellement un tracé propre : le tracé `bassin` de `hub.js` montre maintenant un nuage dont la pluie tombe dans un bassin de rétention en eau, dessiné dans le style Lucide (grille de 24, trait de 2, extrémités et angles arrondis, sans remplissage). C'est la seule icône du portail qui ne soit pas copiée de Lucide, ce que dit le commentaire d'en-tête de `TRACES_ICONES`. Le bassin la distingue du nuage de pluie de la carte plomberie des eaux pluviales du bâtiment, et elle reprend l'idée du favicon de l'outil, au trait du portail.
+
+Deux tracés ont été proposés côte à côte, à la taille de la carte et en grand, en clair et en sombre : nuage, pluie et bassin, retenu, et goutte et bassin. Une cuve enterrée et une maison avec gouttière et descente ont été essayées puis écartées : illisibles à 21 px, et la maison évoquait le bâtiment plutôt que la parcelle.
+
+Contrôlé dans le portail servi en local : la carte et la ligne des nouveautés portent le nouveau tracé, en thème clair comme en sombre, console vide. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec deux avertissements qui précèdent cette séance (cinq mots-clés sur les deux cartes Eau froide, la carte n'en affiche que quatre). À la demande de l'utilisateur, l'outil reprend le même tracé dans sa page, son favicon et son image d'aperçu (son ancien nuage était coupé en haut), dans son propre dépôt. Non publié : part sur `main` quand l'utilisateur le demandera.
+
 ## 2026-11-19, toutes les icônes viennent de Lucide
 
 À la demande de l'utilisateur, chaque icône du portail est désormais un tracé copié tel quel de Lucide (https://lucide.dev/icons/), jamais dessiné à la main. Les tracés de `TRACES_ICONES` (`hub.js`) et de `ICO` (`signalement.js`) ont été comparés un à un au catalogue Lucide (paquet lucide-static 1.68.0, et 0.468.0 pour les tracés d'avant la refonte de certaines icônes) : 46 sur 51 et 9 sur 10 étaient déjà des tracés Lucide exacts. Six ne l'étaient pas et sont remplacés : `bureau` devient briefcase, `son` volume-2, `muet` volume-x, le bouton d'arrêt de la dictée square, `chaussee` truck (le camion demandé le 22 octobre, sans les couches de chaussée ni le trait de 1,5) et `bassin` dam, un ouvrage de retenue, préféré à cloud-rain pour ne pas doubler le nuage de pluie de la carte plomberie des eaux pluviales du bâtiment. Le commentaire d'en-tête de `TRACES_ICONES` pose la règle ; chaque tracé remplacé porte en commentaire le nom de son icône Lucide.
