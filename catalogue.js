@@ -253,18 +253,21 @@ const PORTES = [
     maj: "2026-11-29"
   },
 
+  // Eaux pluviales du bâtiment, des toitures jusqu'aux sorties vers le lot VRD (la Gestion des
+  // eaux pluviales, plus haut, reste l'outil du VRD). Bêta tant qu'elle n'a pas été confrontée
+  // à une affaire déjà calculée.
   {
     id: "dimensionnement-eaux-pluviales",
     nom: "Dimensionnement Eaux pluviales",
-    pitch: "Chéneaux, descentes et collecteurs EP à partir de la surface et de l'intensité de pluie.",
-    en: { nom: "Rainwater Sizing", pitch: "Gutters, downpipes and collectors from the catchment area and the rainfall intensity." },
-    url: "",
+    pitch: "Gouttières, chéneaux, descentes et collecteurs selon le NF DTU 60.11 P3, des toitures au VRD, saisis sur un synoptique, avec note de calcul.",
+    en: { nom: "Rainwater Sizing", pitch: "Gutters, downpipes and collectors to NF DTU 60.11 P3, from the roofs to the site drainage, drawn on a schematic, with a calculation note." },
+    url: "https://mamalric.github.io/calculette-eaux-pluviales/",
     categorie: "plomberie",
-    statut: "a-venir",
+    statut: "beta",
     type: "outil",
     icone: "pluie",
     tags: ["EP", "descentes", "chéneaux", "DTU 60.11"],
-    maj: "2026-08-29"
+    maj: "2026-11-29"
   },
 
   /* Les outils de la feuille de route, pas encore déployés : leurs fiches

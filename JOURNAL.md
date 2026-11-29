@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, calculette Eaux pluviales en bêta
+
+À la demande de l'utilisateur, la carte plomberie "Dimensionnement Eaux pluviales", posée le 29 août en "à venir", passe en bêta et ouvre https://mamalric.github.io/calculette-eaux-pluviales/ (dépôt `mamalric/calculette-eaux-pluviales`, GitHub Pages depuis `main`, vérifiée en ligne le même jour) : évacuation des eaux pluviales du bâtiment selon le NF DTU 60.11 P3, gouttières, chéneaux, entrées d'eau, descentes et collecteurs, des toitures jusqu'aux sorties vers le lot VRD. Accroche et traduction anglaise réécrites d'après l'outil livré, icône pluie et mots-clés inchangés. La Gestion des eaux pluviales reste l'outil du VRD. Bêta tant qu'elle n'a pas été confrontée à une affaire déjà calculée.
+
 ## 2026-11-29, calculette Gaz en bêta
 
 À la demande de l'utilisateur, la plomberie reçoit une carte "Dimensionnement Conduites de gaz", en bêta, vers https://mamalric.github.io/calculette-gaz/ (dépôt `mamalric/calculette-gaz`, GitHub Pages depuis `main`, vérifiée en ligne le même jour) : réseau de gaz en aval du compteur, du poste ou du détendeur selon le NF DTU 61.1 P7, annexe A, logements, chaufferies et GPL. Icône flamme, déjà dessinée pour le chauffage. Rangée en plomberie, où le gaz des logements se traite d'ordinaire ; les mots-clés "gaz" et "chaufferie" la font aussi trouver par la recherche. Bêta tant qu'elle n'a pas été confrontée à une affaire gaz déjà calculée.
