@@ -212,15 +212,15 @@ const PORTES = [
   {
     id: "dimensionnement-eaux-usees-eaux-vannes",
     nom: "Dimensionnement Eaux usées et Eaux vannes",
-    pitch: "Chutes, collecteurs et ventilation primaire des EU et EV, selon les appareils raccordés.",
-    en: { nom: "Waste and Soil Water Sizing", pitch: "Stacks, collectors and primary venting for waste and soil water, from the connected fixtures." },
-    url: "",
+    pitch: "Raccordements, chutes, collecteurs et ventilation des EU et EV selon le NF DTU 60.11, saisis sur un synoptique, avec note de calcul.",
+    en: { nom: "Waste and Soil Water Sizing", pitch: "Branches, stacks, collectors and venting for waste and soil water to NF DTU 60.11, drawn on a schematic, with a calculation note." },
+    url: "https://mamalric.github.io/calculette-eaux-usees/",
     categorie: "plomberie",
-    statut: "a-venir",
+    statut: "beta",
     type: "outil",
     icone: "ondes",
     tags: ["EU", "EV", "évacuation", "DTU 60.11"],
-    maj: "2026-08-29"
+    maj: "2026-11-29"
   },
 
   {

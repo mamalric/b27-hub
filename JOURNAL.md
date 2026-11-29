@@ -2,6 +2,12 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, calculette Eaux usées et Eaux vannes en bêta
+
+À la demande de l'utilisateur, la carte plomberie "Dimensionnement Eaux usées et Eaux vannes", réservée depuis le 2026-08-29, passe de "à venir" à bêta et ouvre la calculette publiée le même jour : https://mamalric.github.io/calculette-eaux-usees/ (dépôt `mamalric/calculette-eaux-usees`). Pitch mis à jour en français et en anglais (raccordements, chutes, collecteurs et ventilation selon le NF DTU 60.11, saisis sur un synoptique, avec note de calcul), icône et mots-clés inchangés.
+
+Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec les deux avertissements déjà connus sur les cartes Eau froide. Carte regardée dans le portail servi en local : pitch, badge bêta et lien vers le site.
+
 ## 2026-11-29, une icône dessinée pour la gestion des eaux pluviales
 
 À la demande de l'utilisateur, la carte VRD "Gestion des eaux pluviales" quitte le barrage Lucide (dam), qu'il trouvait pas du tout parlant pour des eaux pluviales. Lucide n'ayant rien qui dise la gestion des eaux pluviales, l'utilisateur autorise exceptionnellement un tracé propre : le tracé `bassin` de `hub.js` montre maintenant un nuage dont la pluie tombe dans un bassin de rétention en eau, dessiné dans le style Lucide (grille de 24, trait de 2, extrémités et angles arrondis, sans remplissage). C'est la seule icône du portail qui ne soit pas copiée de Lucide, ce que dit le commentaire d'en-tête de `TRACES_ICONES`. Le bassin la distingue du nuage de pluie de la carte plomberie des eaux pluviales du bâtiment, et elle reprend l'idée du favicon de l'outil, au trait du portail.
