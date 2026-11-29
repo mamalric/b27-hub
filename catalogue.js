@@ -273,6 +273,22 @@ const PORTES = [
     maj: "2026-11-29"
   },
 
+  // Réseaux hydrauliques fermés de chauffage et d'eau glacée, du départ de circuit aux émetteurs
+  // (le local technique viendra en v2). Bêta tant qu'elle n'a pas été confrontée à une affaire.
+  {
+    id: "dimensionnement-reseaux-chauffage-eau-glacee",
+    nom: "Dimensionnement des réseaux de chauffage et d'eau glacée",
+    pitch: "Réseaux bitubes de chauffage et d'eau glacée sur synoptique : diamètres, pompes, équilibrage, vase NF EN 12828 et note de calcul.",
+    en: { nom: "Heating and Chilled Water Network Sizing", pitch: "Two-pipe heating and chilled water networks on a schematic: pipe sizes, pumps, balancing, NF EN 12828 expansion vessel and calculation note." },
+    url: "https://mamalric.github.io/calculette-chauffage-eau-glacee/",
+    categorie: "chauffage",
+    statut: "beta",
+    type: "outil",
+    icone: "reseau",
+    tags: ["eau glacée", "hydraulique", "équilibrage", "NF EN 12828"],
+    maj: "2026-11-29"
+  },
+
   /* Les outils de la feuille de route, pas encore déployés : leurs fiches
      sont posées d'avance, statut a-venir, et il n'y aura que l'url et le
      statut à changer au moment de publier. Seuls figurent ici des noms

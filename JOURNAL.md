@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, calculette Chauffage et eau glacée en bêta
+
+À la demande de l'utilisateur, le chauffage reçoit une carte "Dimensionnement des réseaux de chauffage et d'eau glacée", en bêta, vers https://mamalric.github.io/calculette-chauffage-eau-glacee/ (dépôt `mamalric/calculette-chauffage-eau-glacee`, GitHub Pages depuis `main`) : réseaux hydrauliques fermés bitubes, du départ de circuit aux émetteurs, saisis sur un synoptique, diamètres, pompes, équilibrage, deux régimes, vase d'expansion selon la NF EN 12828+A1 et note de calcul. Nom et catégorie décidés avec l'utilisateur le 2026-11-29 dans le cahier des charges de la calculette. Icône `reseau`, déjà dessinée. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec les trois avertissements d'avant (cinq mots-clés sur trois cartes).
+
 ## 2026-11-29, calculette Gaines de ventilation en bêta
 
 À la demande de l'utilisateur, la carte ventilation "Dimensionnement Gaine de ventilation", posée le 29 août en "à venir", passe en bêta et ouvre https://mamalric.github.io/calculette-gaines-ventilation/ (dépôt `mamalric/calculette-gaines-ventilation`, GitHub Pages depuis `main`, vérifiée en ligne le même jour) : sections, vitesses et pertes de charge des réseaux d'air des CTA et caissons (soufflage, reprise, extraction, air neuf, rejet) saisis sur un synoptique, pertes singulières de l'annexe A du NF DTU 68.3 P1-1-1, pression et puissance spécifique du ventilateur, note de calcul. Accroche et traduction anglaise réécrites d'après l'outil livré, sous 140 caractères ; mots-clés "DTU 68.3" et "CTA" ajoutés, icône vent inchangée. La VMC collective viendra en version 2. Bêta tant qu'elle n'a pas été confrontée à une affaire déjà calculée.
