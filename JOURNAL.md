@@ -2,6 +2,14 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, carte du bac à graisse posée en attendant sa publication
+
+À la demande de l'utilisateur, qui prépare la publication de la Calculette Bac à graisse (taille nominale d'un séparateur à graisses selon la NF EN 1825-2), la plomberie reçoit une carte "Dimensionnement Bac à graisse", en statut "à venir" et sans adresse tant que la calculette n'est pas en ligne. Un commentaire au-dessus de la carte donne l'adresse prévue, https://mamalric.github.io/calculette-bac-a-graisse/, et le statut bêta à lui donner le jour de la publication.
+
+Nouvelle icône `marmite` dans `TRACES_ICONES` : le tracé cooking-pot de Lucide, copié tel quel et comparé à lucide-static 1.68.0. C'est aussi le favicon de la calculette.
+
+Contrôlé dans le portail servi en local : la carte "Bientôt" s'affiche dans Plomberie et ECS avec la marmite, console vide. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec les deux avertissements d'avant cette séance (cinq mots-clés sur les cartes eau froide). Commité sur `dev` (da41e37), non poussé.
+
 ## 2026-11-29, calculette Eaux usées et Eaux vannes en bêta
 
 À la demande de l'utilisateur, la carte plomberie "Dimensionnement Eaux usées et Eaux vannes", réservée depuis le 2026-08-29, passe de "à venir" à bêta et ouvre la calculette publiée le même jour : https://mamalric.github.io/calculette-eaux-usees/ (dépôt `mamalric/calculette-eaux-usees`). Pitch mis à jour en français et en anglais (raccordements, chutes, collecteurs et ventilation selon le NF DTU 60.11, saisis sur un synoptique, avec note de calcul), icône et mots-clés inchangés.
