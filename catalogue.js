@@ -237,6 +237,22 @@ const PORTES = [
     maj: "2026-11-29"
   },
 
+  // Réseau de gaz en aval du compteur, du poste ou du détendeur (logements, chaufferies, GPL).
+  // Bêta tant qu'elle n'a pas été confrontée à une affaire gaz déjà calculée.
+  {
+    id: "dimensionnement-conduites-gaz",
+    nom: "Dimensionnement Conduites de gaz",
+    pitch: "Débits, calibres et pressions aux appareils selon le NF DTU 61.1 P7, saisis sur un synoptique, avec note de calcul.",
+    en: { nom: "Gas Pipe Sizing", pitch: "Gas flows, pipe sizes and appliance pressures to NF DTU 61.1 P7, drawn on a schematic, with a calculation note." },
+    url: "https://mamalric.github.io/calculette-gaz/",
+    categorie: "plomberie",
+    statut: "beta",
+    type: "outil",
+    icone: "flamme",
+    tags: ["gaz", "DTU 61.1", "chaufferie", "propane"],
+    maj: "2026-11-29"
+  },
+
   {
     id: "dimensionnement-eaux-pluviales",
     nom: "Dimensionnement Eaux pluviales",

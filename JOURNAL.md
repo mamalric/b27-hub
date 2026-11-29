@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-11-29, calculette Gaz en bêta
+
+À la demande de l'utilisateur, la plomberie reçoit une carte "Dimensionnement Conduites de gaz", en bêta, vers https://mamalric.github.io/calculette-gaz/ (dépôt `mamalric/calculette-gaz`, GitHub Pages depuis `main`, vérifiée en ligne le même jour) : réseau de gaz en aval du compteur, du poste ou du détendeur selon le NF DTU 61.1 P7, annexe A, logements, chaufferies et GPL. Icône flamme, déjà dessinée pour le chauffage. Rangée en plomberie, où le gaz des logements se traite d'ordinaire ; les mots-clés "gaz" et "chaufferie" la font aussi trouver par la recherche. Bêta tant qu'elle n'a pas été confrontée à une affaire gaz déjà calculée.
+
 ## 2026-11-29, calculette Bac à graisse en bêta
 
 La Calculette Bac à graisse est en ligne depuis le 2026-11-29 : https://mamalric.github.io/calculette-bac-a-graisse/ (dépôt `mamalric/calculette-bac-a-graisse`, GitHub Pages depuis `main`, vérifiée en ligne). La carte plomberie "Dimensionnement Bac à graisse", posée le même jour en "à venir", passe en bêta et ouvre ce site ; le commentaire qui annonçait l'adresse est retiré.
