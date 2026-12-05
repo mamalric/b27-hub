@@ -289,6 +289,24 @@ const PORTES = [
     maj: "2026-11-29"
   },
 
+  // Gaines techniques des logements collectifs (VMC, chutes, colonnes d'eau et de chauffage, gaz,
+  // électricité) : dimensions, trappes et plans cotés à donner à l'architecte dès l'esquisse.
+  // Remplace l'ancien Excel de schéma de colonne VMC, d'où le rayon ventilation ; les mots-clés la
+  // font trouver par la plomberie. Bêta tant qu'elle n'a pas été confrontée à une affaire.
+  {
+    id: "dimensionnement-gaines-techniques-logement",
+    nom: "Dimensionnement des gaines techniques de logement",
+    pitch: "Gaines techniques de logements : VMC, chutes et colonnes, dimensions, trappes et plans cotés à donner à l'architecte.",
+    en: { nom: "Housing Service Shaft Sizing", pitch: "Service shafts of apartment buildings: ventilation, stacks and risers, inner sizes, access hatches and plans for the architect." },
+    url: "https://mamalric.github.io/calculette-gaine-technique-logement/",
+    categorie: "ventilation",
+    statut: "beta",
+    type: "outil",
+    icone: "immeuble",
+    tags: ["gaine technique", "VMC", "logement", "trappe"],
+    maj: "2026-12-05"
+  },
+
   /* Les outils de la feuille de route, pas encore déployés : leurs fiches
      sont posées d'avance, statut a-venir, et il n'y aura que l'url et le
      statut à changer au moment de publier. Seuls figurent ici des noms

@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-12-05, calculette Gaines techniques de logement en bêta
+
+À la demande de l'utilisateur, la ventilation reçoit une carte "Dimensionnement des gaines techniques de logement", en bêta, vers https://mamalric.github.io/calculette-gaine-technique-logement/ (dépôt `mamalric/calculette-gaine-technique-logement`, GitHub Pages depuis `main`, version 2 vérifiée en ligne le même jour) : gaines techniques des logements collectifs, débits VMC, chutes, colonnes d'eau et de chauffage, gaz et électricité dans leurs compartiments, dimensions intérieures, trappes et plans cotés à donner à l'architecte dès l'esquisse, rapport et note de calcul. Rangée en ventilation parce qu'elle remplace l'ancien Excel de schéma de colonne VMC ; les mots-clés "gaine technique", "VMC", "logement" et "trappe" la font trouver depuis la recherche. Icône `immeuble`, déjà dessinée. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec les trois avertissements d'avant. Carte regardée dans le portail servi en local : rayon Ventilation, badge bêta, et en tête des derniers outils disponibles ; console vide.
+
 ## 2026-11-29, calculette Chauffage et eau glacée en bêta
 
 À la demande de l'utilisateur, le chauffage reçoit une carte "Dimensionnement des réseaux de chauffage et d'eau glacée", en bêta, vers https://mamalric.github.io/calculette-chauffage-eau-glacee/ (dépôt `mamalric/calculette-chauffage-eau-glacee`, GitHub Pages depuis `main`) : réseaux hydrauliques fermés bitubes, du départ de circuit aux émetteurs, saisis sur un synoptique, diamètres, pompes, équilibrage, deux régimes, vase d'expansion selon la NF EN 12828+A1 et note de calcul. Nom et catégorie décidés avec l'utilisateur le 2026-11-29 dans le cahier des charges de la calculette. Icône `reseau`, déjà dessinée. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec les trois avertissements d'avant (cinq mots-clés sur trois cartes).
