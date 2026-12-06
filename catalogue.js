@@ -75,15 +75,15 @@ const PORTES = [
   {
     id: "calculette-ecs-bouclage",
     nom: "Calculette ECS et Bouclage",
-    pitch: "Besoin de stockage d'eau chaude sanitaire et dimensionnement du bouclage, selon l'usage du bâtiment.",
-    en: { nom: "DHW and Loop Calculator", pitch: "Domestic hot water storage demand and loop sizing, according to the use of the building." },
+    pitch: "Besoins et production d'ECS, distribution jusqu'aux appareils et bouclage sur synoptique, selon la NF EN 12831-3 et le NF DTU 60.11.",
+    en: { nom: "DHW and Loop Calculator", pitch: "DHW demand and production, distribution to the fixtures and loop sizing on a schematic, to NF EN 12831-3 and NF DTU 60.11." },
     url: "https://mamalric.github.io/calculette-ecs-bouclage/",
     categorie: "plomberie",
-    statut: "en-ligne",
+    statut: "beta",
     type: "outil",
     icone: "gouttes",
-    tags: ["ECS", "bouclage", "COSTIC", "DTU 60.11"],
-    maj: "2026-08-29"
+    tags: ["ECS", "bouclage", "NF EN 12831-3", "DTU 60.11", "distribution", "production", "COSTIC"],
+    maj: "2026-12-06"
   },
 
   {

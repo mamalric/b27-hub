@@ -2,6 +2,10 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-12-06, Calculette ECS et Bouclage refondue, en bêta
+
+À la demande de l'utilisateur, la carte de la Calculette ECS et Bouclage suit sa refonte mise en ligne le même jour : la même adresse ouvre maintenant la nouvelle page (besoins et production selon la NF EN 12831-3, distribution jusqu'aux appareils et bouclage sur synoptique selon le NF DTU 60.11, options des guides COSTIC signalées non normatives, note de calcul B27), l'ancienne version restant à `v24.html`. Phrase d'accroche et traduction anglaise réécrites, mots-clés complétés (les quatre affichés : ECS, bouclage, NF EN 12831-3, DTU 60.11), statut passé en bêta comme les autres calculettes refondues, le temps que l'utilisateur l'essaie sur une affaire. `python tests/verifier_catalogue.py` : catalogue conforme.
+
 ## 2026-12-05, calculette Gaines techniques de logement en bêta
 
 À la demande de l'utilisateur, la ventilation reçoit une carte "Dimensionnement des gaines techniques de logement", en bêta, vers https://mamalric.github.io/calculette-gaine-technique-logement/ (dépôt `mamalric/calculette-gaine-technique-logement`, GitHub Pages depuis `main`, version 2 vérifiée en ligne le même jour) : gaines techniques des logements collectifs, débits VMC, chutes, colonnes d'eau et de chauffage, gaz et électricité dans leurs compartiments, dimensions intérieures, trappes et plans cotés à donner à l'architecte dès l'esquisse, rapport et note de calcul. Rangée en ventilation parce qu'elle remplace l'ancien Excel de schéma de colonne VMC ; les mots-clés "gaine technique", "VMC", "logement" et "trappe" la font trouver depuis la recherche. Icône `immeuble`, déjà dessinée. Catalogue contrôlé par `tests/verifier_catalogue.py` : conforme, avec les trois avertissements d'avant. Carte regardée dans le portail servi en local : rayon Ventilation, badge bêta, et en tête des derniers outils disponibles ; console vide.
